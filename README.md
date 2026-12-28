@@ -1,5 +1,7 @@
 # UAS Machine Learning (Kelompok A4)
 
+Demo online: https://ardiashtegar.pythonanywhere.com
+
 ## Instalasi
     pip install -r requirements.txt
 
