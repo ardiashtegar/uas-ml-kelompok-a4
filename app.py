@@ -25,7 +25,7 @@ linkage = data_pelanggan["linkage"]
 scaler = data_pelanggan["scaler"]
 ringkasan_notebook = data_pelanggan["ringkasan"]
 nama_cluster = data_pelanggan["nama_cluster"]
-urutan_cluster = [nama_cluster[i] for i in [3, 1, 2, 0]]
+urutan_cluster = [nama_cluster[i] for i in [1, 3, 0, 2]]
 
 fitur = ["Recency", "Frequency", "Monetary"]
 nilai_tengah = pd.read_csv("rfm.csv")[fitur].median()
@@ -189,7 +189,7 @@ def buat_ringkasan(df):
 
 
 def buat_karakteristik(baris):
-    if baris["Recency"] <= nilai_tengah["Recency"]:
+    if baris["Recency"] <= 30:
         waktu = "Baru Belanja"
     else:
         waktu = "Lama Tidak Belanja"
